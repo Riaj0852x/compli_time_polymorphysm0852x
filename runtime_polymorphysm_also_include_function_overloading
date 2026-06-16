@@ -1,0 +1,49 @@
+import java.util.Scanner;
+import java.util.*;
+
+
+class student{
+
+    int roll;
+    String name;
+    String  deptt;
+    int id;
+    float idd;
+
+    public void printinfo(String name){
+        System.out.println(name);
+
+    }
+    public void  printinfo(int roll){
+
+        System.out.println(roll);
+    }
+    public void printinfo(String deptt,int roll){
+
+        System.out.println(deptt);
+        System.out.println(roll);
+    }
+
+    public void printinfo(String name,int id,float idd){
+
+    }
+
+
+}
+
+
+
+
+public class Main{
+    public static void main(String[] args)  {
+
+        student  st1 = new student();
+
+        st1.name="riaj";
+        st1.deptt="CSE";
+        st1.roll=40;
+
+        st1.printinfo(st1.deptt,st1.roll);
+
+    }
+}
